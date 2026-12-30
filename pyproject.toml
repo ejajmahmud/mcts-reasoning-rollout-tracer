@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcts-reasoning-rollout-tracer"
+version = "0.1.0"
+description = "Validates and analyzes Monte Carlo Tree Search (MCTS) reasoning rollouts: UCT selection score verification, visit-count backpropagation invariants, dead-end pruning, and best-path extraction"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+mcts-reasoning-rollout-tracer = "mcts_reasoning_rollout_tracer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcts_reasoning_rollout_tracer*"]
